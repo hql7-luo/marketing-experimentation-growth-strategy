@@ -2,7 +2,7 @@
 
 **Do promotional emails actually make customers more likely to buy?**
 
-I used data from a real experiment with 64,000 shoppers to find out which promotional emails actually increase purchases—and whether smarter targeting is worth the extra effort.
+I used data from a real experiment with 64,000 shoppers to find out which promotional emails actually increase purchases, and whether smarter targeting is worth the extra effort.
 
 **Skills demonstrated:** Business problem framing, A/B testing, SQL/Python analysis, statistical reasoning and management decision-making.
 
@@ -20,7 +20,7 @@ I used data from a real experiment with 64,000 shoppers to find out which promot
 
 ![Which email got more customers to buy? No Email 0.573%, Women's Apparel Email 0.884%, Men's Apparel Email 1.253%. These are two-week purchase rates from a historical randomized experiment.](reports/figures/00_purchase_rate_overview.png)
 
-**In everyday terms:** Compared with no email, the men's apparel promotion was estimated to add about **7 buying customers per 1,000 assigned shoppers** over two weeks. This is an average estimate from the historical experiment, with uncertainty—not a promise of future results. “Men's” and “Women's” name the apparel promotions, not the shoppers' gender. Purchase rate counts shoppers who bought; it is not sales revenue, profit or number of orders.
+**In everyday terms:** Compared with no email, the men's apparel promotion was estimated to add about **7 buying customers per 1,000 assigned shoppers** over two weeks. This is an average estimate from the historical experiment, with uncertainty, not a promise of future results. “Men's” and “Women's” name the apparel promotions, not the shoppers' gender. Purchase rate counts shoppers who bought; it is not sales revenue, profit or number of orders.
 
 ## Explore the analysis
 
@@ -119,7 +119,7 @@ Execute `notebooks/01_research.ipynb` using the installed environment from the p
 
 ## Project map and portfolio fit
 
-`src/marketing_analytics/` — audited ingestion, inference, models, HT evaluation, pipeline, figures · `sql/` — visible SQLite queries · `tests/` — hand calculations, exhaustive randomization unbiasedness, split/leakage/capacity invariants · `notebooks/` — executed research · `reports/` — aggregate evidence, purchase-rate overview, six detailed figures, memo · `docs/` — frozen plan, methods, source rights, portfolio distinction.
+`src/marketing_analytics/`: audited ingestion, inference, models, HT evaluation, pipeline, figures · `sql/`: visible SQLite queries · `tests/`: hand calculations, exhaustive randomization unbiasedness, split/leakage/capacity invariants · `notebooks/`: executed research · `reports/`: aggregate evidence, purchase-rate overview, six detailed figures, memo · `docs/`: frozen plan, methods, source rights, portfolio distinction.
 
 This project complements existing supply-chain planning, B2B sales workflow, enterprise RAG and customer due diligence with **marketing experimentation, statistical inference, customer strategy and constrained resource allocation**. [Existing-project audit](docs/project-positioning.md).
 
