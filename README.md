@@ -87,7 +87,7 @@ All figures are generated from exported aggregates; PNG and SVG versions are inc
 
 ## Reproduce locally
 
-Python **3.12 or 3.13**, Git. Exact dependencies are locked; publisher rows are **not included** because redistribution permission is unverified. The downloader pins the original publisher bytes and stops on changed content. Original source is HTTP; HTTPS certificate verification failed during acquisition, and no TLS verification bypass was used.
+Python **3.12 or 3.13**, Git. Exact dependencies are locked; publisher rows are **not included** because redistribution permission is unverified. The downloader pins the original publisher bytes and stops on changed content.
 
 ```bash
 git clone https://github.com/hql7-luo/marketing-experimentation-growth-strategy.git
@@ -117,10 +117,10 @@ Execute `notebooks/01_research.ipynb` using the installed environment from the p
 
 **Next experiment:** equal-budget random Men vs segment incremental targeting plus no-email control, frozen rules, actual contribution costs, deliverability/unsubscribe guardrails and a management-approved minimum effect. [Full experiment recommendation](reports/executive_memo.md).
 
-## Project map and portfolio fit
+## Project map
 
-`src/marketing_analytics/`: audited ingestion, inference, models, HT evaluation, pipeline, figures · `sql/`: visible SQLite queries · `tests/`: hand calculations, exhaustive randomization unbiasedness, split/leakage/capacity invariants · `notebooks/`: executed research · `reports/`: aggregate evidence, purchase-rate overview, six detailed figures, memo · `docs/`: frozen plan, methods, source rights, portfolio distinction.
-
-This project complements existing supply-chain planning, B2B sales workflow, enterprise RAG and customer due diligence with **marketing experimentation, statistical inference, customer strategy and constrained resource allocation**. [Existing-project audit](docs/project-positioning.md).
+`src/marketing_analytics/`: audited ingestion, inference, models, HT evaluation, pipeline, figures · `sql/`: visible SQLite queries · `tests/`: hand calculations, exhaustive randomization unbiasedness, split/leakage/capacity invariants · `notebooks/`: executed research · `reports/`: aggregate evidence, purchase-rate overview, six detailed figures, memo · `docs/`: frozen plan, methods, source rights.
 
 Source: Kevin Hillstrom, [MineThatData E-Mail Analytics and Data Mining Challenge, March 20, 2008](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html). MIT applies to original project code/documentation only, not the source dataset.
+
+Independent project by Haoqi Luo. I chose the question, checked the data and results, and decided the conclusions. AI coding tools helped with the implementation.

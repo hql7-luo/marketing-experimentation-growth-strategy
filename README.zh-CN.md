@@ -89,6 +89,6 @@
 
 下一轮以**相同预算**随机比较男装基准、细分增量策略和不发邮件，提前固定规则，采集真实利润贡献与退订数据，并由管理层定义值得投入的最小效应。[完整备忘录](reports/executive_memo.zh-CN.md)。
 
-项目补足现有供应链、B2B 销售、RAG 和客户调查中的**营销实验＋统计推断＋客户策略＋资源分配**能力。[项目差异审查](docs/project-positioning.md)。
-
 原始来源：[Kevin Hillstrom / MineThatData，2008-03-20](https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html)。
+
+罗浩绮的独立项目。我确定问题，核对数据和结果，并决定结论；代码实现借助了 AI 工具。
